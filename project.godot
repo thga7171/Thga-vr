@@ -1,0 +1,14 @@
+; Engine configuration file.
+; Thga VR - a simple OpenXR sandbox for Meta Quest.
+config_version=5
+
+[application]
+config/name="Thga VR"
+run/main_scene="res://Main.tscn"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+
+[xr]
+openxr/enabled=true
