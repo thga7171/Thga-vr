@@ -44,6 +44,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: Thga-VR-APK
-          path: build/ThgaVR.apk
+          path: /home/runner/.local/share/godot/builds/Meta Quest/ThgaVR.apk
           if-no-files-found: error
           retention-days: 14
